@@ -1,0 +1,53 @@
+{
+  "sample": {
+    "train_rows": 254024,
+    "test_rows": 88749,
+    "train_days": 46,
+    "test_days": 16
+  },
+  "auc": 0.5798,
+  "accuracy": 0.5497,
+  "test_positive_rate": 0.4053,
+  "market_next_day_return_pct": -0.507,
+  "top10pct_next_day_return_pct": 1.316,
+  "spread_top_minus_bottom_pct": 1.036,
+  "bucket_return_pct": {
+    "1": -0.428,
+    "2": -1.067,
+    "3": -0.924,
+    "4": -0.726,
+    "5": 0.608
+  },
+  "bucket_rows": {
+    "1": 17750,
+    "2": 17750,
+    "3": 17749,
+    "4": 17750,
+    "5": 17750
+  },
+  "walk_forward": [
+    {
+      "fold": 1,
+      "test_window": "09-02~09-15",
+      "auc": 0.4671,
+      "top10pct_return_pct": -0.602,
+      "market_return_pct": -0.233
+    },
+    {
+      "fold": 2,
+      "test_window": "09-16~09-30",
+      "auc": 0.6167,
+      "top10pct_return_pct": 0.28,
+      "market_return_pct": -0.058
+    },
+    {
+      "fold": 3,
+      "test_window": "10-08~10-21",
+      "auc": 0.5481,
+      "top10pct_return_pct": 0.406,
+      "market_return_pct": -0.675
+    }
+  ],
+  "walk_forward_auc_mean": 0.544,
+  "walk_forward_auc_std": 0.0611
+}

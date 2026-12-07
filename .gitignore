@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.idea/
+.venv/
+venv/
+
+# 大文件：测试集明细 43MB，可随时用 train.py 重新生成，不进版本库
+output/test_predictions.csv
